@@ -1,6 +1,6 @@
 # Project Sentinel
 
-Modular Edge Smart Property Management Platform
+Modular Edge Smart Property Management Platforms
 
 Author:
 Babatunde Alli
